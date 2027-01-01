@@ -38,7 +38,9 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
             src={project.screenshotSrc}
             alt={`Screenshot of ${project.title}`}
             fill
-            className="object-cover rounded-t-[4px]"
+            className={`object-cover rounded-t-[4px] ${
+              project.screenshotFocus === "left-top" ? "object-left-top" : ""
+            }`}
             sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 47vw"
           />
         </div>
