@@ -21,6 +21,13 @@ export const projects: Project[] = [
   },
   {
     id: "2",
+    title: "TBPN Ultradome - run the studio in a pixel art browser game",
+    screenshotSrc: getAssetPath("/assets/tbpn-ultradome.webp"),
+    demoUrl: "https://tbpn-ultradome.vercel.app/",
+    tags: ["Pixel Art", "Browser Game"],
+  },
+  {
+    id: "3",
     title: "Anystring - strum anything like a guitar",
     screenshotSrc: getAssetPath("/assets/anystring.webp"),
     demoUrl: "https://prayush21.github.io/anystring-web/",
@@ -28,7 +35,7 @@ export const projects: Project[] = [
     tags: ["Computer Vision", "MediaPipe", "Python", "TypeScript"],
   },
   {
-    id: "3",
+    id: "4",
     title: "Cursor Scroll - a LinkedIn to X Chrome Extension",
     screenshotSrc: getAssetPath("/assets/cursor-scroll.png"),
     screenshotFocus: "left-top",
@@ -36,14 +43,14 @@ export const projects: Project[] = [
     tags: ["Chrome Extension", "JavaScript", "CSS"],
   },
   {
-    id: "4",
+    id: "5",
     title: "Linked-inator - LinkedIn profiles for famous people who never had one",
     screenshotSrc: getAssetPath("/assets/linked-inator.webp"),
     screenshotFocus: "left-top",
     tags: ["Parody", "JavaScript", "CSS"],
   },
   {
-    id: "5",
+    id: "6",
     title: "Connect Signull - a multiplayer word game",
     screenshotSrc: getAssetPath("/assets/connect-signull-3.png"),
     demoUrl: "https://connect-signull.vercel.app/",
@@ -51,7 +58,7 @@ export const projects: Project[] = [
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
   },
   {
-    id: "6",
+    id: "7",
     title: "Connect - a collaborative word game (Prototype)",
     screenshotSrc: getAssetPath("/assets/connect-screenshot.png"),
     demoUrl: "https://connect-38fe1.web.app/",
@@ -59,7 +66,7 @@ export const projects: Project[] = [
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
   },
   {
-    id: "7",
+    id: "8",
     title: "Netflix-like Video Player Chrome Extension",
     screenshotSrc: getAssetPath("/assets/n-player-logo.png"),
     demoUrl:
@@ -67,7 +74,7 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/prayush21/video-player-chrome-extension",
   },
   {
-    id: "8",
+    id: "9",
     title: "Feedback Pulse - Product Feedback Agent",
     screenshotSrc: getAssetPath("/assets/feedback-pulse-screenshot.png"),
     demoUrl: "https://feedback-pulse.prayushdave.workers.dev/",
@@ -75,14 +82,14 @@ export const projects: Project[] = [
   },
 
   {
-    id: "9",
+    id: "10",
     title: "Cricket D3 (Dismissal Distribution Dashboard)",
     screenshotSrc: getAssetPath("/assets/cricket-tera-dashboard.png"),
     repoUrl: "https://github.com/prayush21/cricket-tera",
     tags: ["Python", "Data Analysis & Visualization", "PostgresDB"],
   },
   {
-    id: "10",
+    id: "11",
     title: "Wordle for Mom",
     screenshotSrc: getAssetPath("/assets/wordle-clone-image.png"),
     demoUrl: "https://wordleforreal.netlify.app/",
@@ -90,7 +97,7 @@ export const projects: Project[] = [
     tags: ["Creative Coding", "Typescript", "React"],
   },
   {
-    id: "11",
+    id: "12",
     title: "Weather Dashboard",
     screenshotSrc: getAssetPath("/assets/weather-app-ss.png"),
     demoUrl: "https://weather-app-zeta-silk-68.vercel.app/",
