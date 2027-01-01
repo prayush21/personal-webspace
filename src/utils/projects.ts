@@ -47,6 +47,7 @@ export const projects: Project[] = [
     title: "Linked-inator - LinkedIn profiles for famous people who never had one",
     screenshotSrc: getAssetPath("/assets/linked-inator.webp"),
     screenshotFocus: "left-top",
+    demoUrl: "https://corposlops.vercel.app",
     tags: ["Parody", "JavaScript", "CSS"],
   },
   {
