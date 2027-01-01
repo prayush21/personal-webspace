@@ -14,7 +14,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: "1",
-    title: "NWTG Wrapped - a playable year in review for a comedy quiz show",
+    title: "NWTG Wrapped - I made my coding agents watch all of S1 and S2 of my favourite quiz show",
     screenshotSrc: getAssetPath("/assets/nwtg-wrapped.webp"),
     demoUrl: "https://claude.ai/artifact/1R9Xb5irm8BvD2wMPMXejE",
     tags: ["Data Storytelling", "Interactive Quiz"],
